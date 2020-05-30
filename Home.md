@@ -1,7 +1,7 @@
 # Welcome to the testproject wiki!
 Here I'm going to outline my plans for how this project will be worked on.
 # Issues
-Comments, concerns, questions, can be raised via issues.
+Comments, concerns, questions, can be raised via issues. Issues will be the system of record for discussions and decisions.
 # Project board
 Check out the project board to see a picture of what's planned, in progress, and done.
 # Referencing code
